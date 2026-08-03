@@ -1,0 +1,62 @@
+/* Add Item form card. */
+
+.form {
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06);
+}
+
+.title {
+  font-size: 1.1rem;
+  margin-bottom: 16px;
+}
+
+.fields {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.input {
+  flex: 1 1 160px;
+  padding: 10px 12px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  font-size: 0.95rem;
+}
+
+.input:focus {
+  outline: none;
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+}
+
+/* Green Add button with a hover effect. */
+.addButton {
+  flex: 0 0 auto;
+  padding: 10px 20px;
+  background-color: var(--green);
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.15s ease, transform 0.05s ease;
+}
+
+.addButton:hover {
+  background-color: var(--green-dark);
+}
+
+.addButton:active {
+  transform: translateY(1px);
+}
+
+.error {
+  margin-top: 12px;
+  color: var(--red);
+  font-size: 0.9rem;
+}

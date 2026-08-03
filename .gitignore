@@ -1,0 +1,43 @@
+# ===========================
+# VS Code / IDE
+# ===========================
+.vscode/
+.claude/
+
+# ===========================
+# Python
+# ===========================
+backend/venv/
+backend/.venv/
+backend/__pycache__/
+**/__pycache__/
+*.py[cod]
+
+# Environment Variables
+backend/.env
+.env
+
+# ===========================
+# React / Node
+# ===========================
+frontend/node_modules/
+frontend/dist/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ===========================
+# Docker
+# ===========================
+mysql_data/
+
+# ===========================
+# Operating System
+# ===========================
+.DS_Store
+Thumbs.db
+
+# ===========================
+# Logs
+# ===========================
+*.log
